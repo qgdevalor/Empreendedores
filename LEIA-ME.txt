@@ -1,0 +1,39 @@
+QG DE VALOR — SITE COMERCIAL
+============================
+
+ARQUIVOS
+- index.html        Conteúdo e estrutura do site.
+- style.css         Visual, cores, tamanhos e responsividade.
+- script.js         Interações, filtros, seleção de serviços e WhatsApp.
+- assets/           Logomarca, favicon, imagens dos cardápios e QR codes.
+
+COMO ABRIR
+1. Extraia o ZIP inteiro, preservando as pastas.
+2. Abra index.html no navegador para visualizar.
+3. Para publicar no GitHub Pages, envie index.html, style.css, script.js e a pasta assets/ para a raiz do repositório, e habilite Pages nas configurações.
+
+COMO PERSONALIZAR
+- Nome, textos, serviços e seções: edite index.html.
+- Paleta de cores: edite as variáveis no início de style.css.
+- Detalhes descritivos dos serviços: edite o objeto SERVICES em script.js.
+- WhatsApp: CONFIG.whatsapp no início de script.js, e altere também os links https://wa.me/5541988223209 no index.html.
+- Instagram: links https://www.instagram.com/qgdevalor/ no index.html.
+- QR codes: estão em assets/qr-instagram.png e assets/qr-whatsapp.png. Se alterar os links, gere novamente os QR codes.
+- Projeto de demonstração: a página Evolve Barbearia é uma referência externa e o link pode ser substituído no index.html.
+- Para compartilhamento com imagem no WhatsApp, atualize og:image em index.html com uma URL HTTPS absoluta pública da imagem, após publicar o site.
+
+FUNCIONALIDADES
+- Navegação fixa e menu responsivo.
+- Filtros de serviços por categoria.
+- Modal com detalhes de cada serviço.
+- Adicionar/remover serviços de uma proposta personalizada.
+- Formulário que monta mensagem no WhatsApp sem backend.
+- Materiais visuais dos cardápios de apresentação.
+- Dois QR codes reais, gerados e verificados: Instagram da QG de Valor e WhatsApp (41) 98822-3209.
+
+OBSERVAÇÕES
+- A página NÃO recebe pagamentos, NÃO armazena dados e NÃO cria agendamentos automaticamente. Ela apresenta essas soluções como serviços da QG de Valor.
+- A aprovação do Perfil da Empresa no Google e a posição em resultados de busca dependem da plataforma. Não há promessa de posição, clientes ou faturamento.
+- Nenhuma API de agendamento foi conectada. O formulário prepara uma mensagem de orçamento via WhatsApp.
+- Fontes do Google carregam online; o site tem fontes alternativas para uso sem internet.
+- Para melhor experiência, publique sob HTTPS.
